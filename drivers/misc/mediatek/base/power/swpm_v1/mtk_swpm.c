@@ -28,9 +28,6 @@
 #ifdef CONFIG_MTK_DRAMC
 #include <mtk_dramc.h>
 #endif
-#ifdef CONFIG_MTK_GPU_SWPM_SUPPORT
-#include <mtk_gpu_power_sspm_ipi.h>
-#endif
 #include <mtk_swpm_common.h>
 #include <mtk_swpm_platform.h>
 #include <mtk_swpm_interface.h>
